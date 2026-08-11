@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>测试站点</title>
+    <style>
+        *{margin: 0;padding: 0;box-sizing: border-box;}
+        body{background:#f5f7fa;padding:40px;font-family:system-ui;}
+        .box{max-width:600px;margin:0 auto;background:#fff;padding:30px;border-radius:12px;box-shadow:0 2px 12px #00000015;}
+        h1{color:#222;margin-bottom:20px;font-size:24px;}
+        p{color:#555;margin:8px 0;line-height:1.6}
+        #result{margin-top:20px;padding:15px;background:#f1f5ff;border-radius:8px;}
+        button{margin-top:15px;padding:10px 22px;background:#2563eb;color:white;border:none;border-radius:6px;cursor:pointer;}
+    </style>
+</head>
+<body>
+<div class="box">
+    <h1>GitHub静态测试网站</h1>
+    <p>本站点托管在GitHub仓库，由GitHub Pages部署</p>
+    <p>时间测试：<span id="nowTime"></span></p>
+    <div id="result"></div>
+    <button onclick="runTest()">执行JS测试</button>
+</div>
+
+<!--引入外部js文件-->
+<script src="./test.js"></script>
+</body>
+</html>
